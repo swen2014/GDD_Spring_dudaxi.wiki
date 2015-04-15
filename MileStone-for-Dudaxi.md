@@ -16,7 +16,7 @@
 	Add Letter to the scene [ √ ] 
 	Handle the collision [ √ ] 
 	Develop the random letter pop up[ Not yet ] 
-	Pitch[ √ ] 
+	Pitch prepare[ √ ] 
 
 ## Week 9: Apr 14 - Apr 21
 	Adding the win/ lose pop up scene
