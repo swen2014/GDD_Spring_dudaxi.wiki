@@ -1,6 +1,6 @@
 # [PM Log for Tony](https://github.com/tonyfu511/CloudJumper-SpriteBuilder/blob/master/CloudJumper.spritebuilder/Milestone.pdf) (PM: Dudaxi)
 
-# Milestone (PM: Dudaxi)
+# Milestone PM: Dudaxi
 
 ### Week 6 (03/31)
 
