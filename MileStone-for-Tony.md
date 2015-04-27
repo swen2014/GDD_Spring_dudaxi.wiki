@@ -2,6 +2,8 @@
 
 # Milestone PM: Dudaxi
 
+# Milestone (PM: Dudaxi)
+
 ### Week 6 (03/31)
 
 Finish the screen scrolling that make the screen can move with the character [done]
@@ -26,8 +28,8 @@ Add score label [done]
 
 ### Week 9 (04/21)
 
-Adjust the cloud generation logic, and scrolling speed
+Adjust the cloud generation logic, and scrolling speed [done]
 
-Keep user data
+Keep user data [done]
 
-Add advanced feature
+Add advanced feature [done]
