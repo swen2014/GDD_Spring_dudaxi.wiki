@@ -21,4 +21,5 @@
 ## Week 9: Apr 14 - Apr 21
 	Adding the win/ lose pop up scene[ √ ]
 	Adding the instruction and facebook button on the MainScene[ √ ]
+        Refine the random letter pop mechanism[ √ ]
 	Poster[ √ ]
