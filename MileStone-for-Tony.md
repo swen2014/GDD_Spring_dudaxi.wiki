@@ -2,8 +2,6 @@
 
 # Milestone PM: Dudaxi
 
-# Milestone (PM: Dudaxi)
-
 ### Week 6 (03/31)
 
 Finish the screen scrolling that make the screen can move with the character [done]
